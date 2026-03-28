@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+
+
+
+
+
+.navbar-container {
+  perspective: 1000px; 
+}
+
+
+@keyframes sway {
+  0%   { transform: rotateY(-15deg); }
+  50%  { transform: rotateY(15deg); }
+  100% { transform: rotateY(-15deg); }
+}
+
+
+.spinLogo {
+  animation: sway 5s ease-in-out infinite;
+  backface-visibility: hidden;
+  text-shadow: 
+
+    0 0 30px #000;      
+}
+
+@keyframes dance {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+.dance {
+  animation: dance 2s ease-in-out infinite;
+}
+body {
+  background-color: #020617; /* Matches slate-950 */
+  scroll-behavior: smooth;
+}
+
+/* Custom selection color to match your purple theme */
+::selection {
+  background: #130a24;
+  color: white;
+}
+
+
+/* Custom Scrollbar for CineVibes */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #3b0764;
+  border-radius: 10px;
+}
+
+/* Optional: Add a glow when hovering over the scrollbar */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.5);
+}
